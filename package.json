@@ -1,0 +1,14 @@
+{
+  "name": "project-cc",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:front": "pnpm --filter front dev",
+    "dev:back": "pnpm --filter back dev",
+    "dev": "pnpm run dev:back & pnpm run dev:front"
+  },
+  "packageManager": "pnpm@10.28.2",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
